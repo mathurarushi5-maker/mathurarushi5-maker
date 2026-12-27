@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="150" viewBox="0 0 760 150" role="img" aria-label="Dark toolbox with HTML, CSS, JavaScript, TypeScript, GitHub and design tools">
+  <g fill="#232936" stroke="#3A4050" stroke-width="2">
+    <rect x="0" y="0" width="116" height="150" rx="22"/><rect x="128" y="0" width="116" height="150" rx="22"/><rect x="256" y="0" width="116" height="150" rx="22"/><rect x="384" y="0" width="116" height="150" rx="22"/><rect x="512" y="0" width="116" height="150" rx="22"/><rect x="640" y="0" width="120" height="150" rx="22"/>
+  </g>
+  <g fill="#F3F4F6" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"><text x="58" y="112">HTML</text><text x="186" y="112">CSS</text><text x="314" y="112">JavaScript</text><text x="442" y="112">TypeScript</text><text x="570" y="112">GitHub</text><text x="700" y="112">Design</text></g>
+  <g><rect x="38" y="32" width="40" height="48" rx="8" fill="#F9A8D4"/><rect x="166" y="32" width="40" height="48" rx="8" fill="#93C5FD"/><circle cx="314" cy="56" r="24" fill="#FDE68A"/><circle cx="442" cy="56" r="24" fill="#A78BFA"/><circle cx="570" cy="56" r="24" fill="#C4B5FD"/><path d="M678 38l40 18-40 18z" fill="#A78BFA"/></g>
+  <g fill="#29243D" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle" font-size="15"><text x="314" y="62">JS</text><text x="442" y="62" fill="#29243D">TS</text><text x="570" y="62">GH</text></g>
+</svg>
