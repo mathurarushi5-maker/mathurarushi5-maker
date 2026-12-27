@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="Cottage-core cover for Unwind">
+  <rect width="600" height="340" rx="28" fill="#F4F7F1"/><circle cx="510" cy="56" r="90" fill="#DCEBCE" opacity=".8"/>
+  <rect x="70" y="210" width="460" height="72" rx="36" fill="#C8D6B8"/>
+  <g stroke="#9BAD8A" stroke-width="5" stroke-linecap="round"><path d="M116 196v-58M116 160l-24-22M116 174l25-24"/><path d="M500 214v-55M500 178l-20-18"/></g>
+  <g><rect x="180" y="145" width="240" height="137" rx="12" fill="#A78B6D"/><path d="M145 158l155-96 155 96z" fill="#82916B"/><rect x="270" y="192" width="62" height="90" rx="8" fill="#6F5C4B"/><rect x="205" y="182" width="44" height="44" rx="6" fill="#FDE68A"/><rect x="350" y="182" width="44" height="44" rx="6" fill="#FDE68A"/>
+  <g fill="#F9A8D4"><circle cx="227" cy="204" r="6"/><circle cx="372" cy="204" r="6"/></g></g>
+  <g fill="#F3E7A7"><circle cx="227" cy="204" r="20"/><circle cx="372" cy="204" r="20"/></g>
+  <g fill="#F3E7A7" opacity=".35"><circle cx="227" cy="204" r="20"/><circle cx="372" cy="204" r="20"/></g>
+  <g fill="none" stroke="#FFF" stroke-width="3" opacity=".8"><path d="M150 90l8 20 20 8-20 8-8 20-8-20-20-8 20-8z"/></g>
+</svg>
