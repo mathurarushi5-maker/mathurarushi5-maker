@@ -28,82 +28,52 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <table width="100%">
-        <tr>
-          <td width="42%"><a href="https://github.com/mathurarushi5-maker/arushidesign"><img src="./assets/projects/arushidesign.png" alt="A cozy clay cottage and playful design portfolio palette." width="100%"></a></td>
-          <td valign="middle">
-            <h3><a href="https://github.com/mathurarushi5-maker/arushidesign">Arushi Design</a></h3>
-            <p>A design portfolio for curious, colorful web experiences.</p>
-            <p><code>Portfolio</code> <code>Design</code></p>
-          </td>
-        </tr>
-      </table>
+      <a href="https://github.com/mathurarushi5-maker/arushidesign"><img align="left" width="145" src="./assets/projects/arushidesign.png" alt="A cozy clay cottage and playful design portfolio palette."></a>
+      <h3><a href="https://github.com/mathurarushi5-maker/arushidesign">Arushi Design</a></h3>
+      <p>A design portfolio for curious, colorful web experiences.</p>
+      <p><code>Portfolio</code> <code>Design</code></p>
+      <br clear="left">
     </td>
     <td width="50%" valign="top">
-      <table width="100%">
-        <tr>
-          <td width="42%"><a href="https://github.com/mathurarushi5-maker/unwind"><img src="./assets/projects/unwind.png" alt="A tiny sage-green cottage with a glowing window and garden." width="100%"></a></td>
-          <td valign="middle">
-            <h3><a href="https://github.com/mathurarushi5-maker/unwind">Unwind</a></h3>
-            <p>A cozy decorating game for rooms, stickers, and little charms.</p>
-            <p><code>Game</code> <code>Creative coding</code></p>
-            <p><a href="https://mathurarushi5-maker.github.io/unwind/"><strong>Play the demo →</strong></a></p>
-          </td>
-        </tr>
-      </table>
+      <a href="https://github.com/mathurarushi5-maker/unwind"><img align="left" width="145" src="./assets/projects/unwind.png" alt="A tiny sage-green cottage with a glowing window and garden."></a>
+      <h3><a href="https://github.com/mathurarushi5-maker/unwind">Unwind</a></h3>
+      <p>A cozy decorating game for rooms, stickers, and little charms.</p>
+      <p><code>Game</code> <code>Creative coding</code></p>
+      <p><a href="https://mathurarushi5-maker.github.io/unwind/"><strong>Play the demo →</strong></a></p>
+      <br clear="left">
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <table width="100%">
-        <tr>
-          <td width="42%"><a href="https://github.com/mathurarushi5-maker/mood-aquarium"><img src="./assets/projects/mood-aquarium.png" alt="A glass aquarium with pastel fish, sea plants, and a tiny cave." width="100%"></a></td>
-          <td valign="middle">
-            <h3><a href="https://github.com/mathurarushi5-maker/mood-aquarium">Mood Aquarium</a></h3>
-            <p>A small, soothing aquarium experiment for the browser.</p>
-            <p><code>HTML</code> <code>Play</code></p>
-          </td>
-        </tr>
-      </table>
+      <a href="https://github.com/mathurarushi5-maker/mood-aquarium"><img align="left" width="145" src="./assets/projects/mood-aquarium.png" alt="A glass aquarium with pastel fish, sea plants, and a tiny cave."></a>
+      <h3><a href="https://github.com/mathurarushi5-maker/mood-aquarium">Mood Aquarium</a></h3>
+      <p>A small, soothing aquarium experiment for the browser.</p>
+      <p><code>HTML</code> <code>Play</code></p>
+      <br clear="left">
     </td>
     <td width="50%" valign="top">
-      <table width="100%">
-        <tr>
-          <td width="42%"><a href="https://github.com/mathurarushi5-maker/excuse-generator"><img src="./assets/projects/excuse-generator.png" alt="Pastel clay speech bubbles, notes, and pencil." width="100%"></a></td>
-          <td valign="middle">
-            <h3><a href="https://github.com/mathurarushi5-maker/excuse-generator">Excuse Generator</a></h3>
-            <p>A playful excuse-maker with a desperation dial.</p>
-            <p><code>HTML</code> <code>JavaScript</code></p>
-            <p><a href="https://mathurarushi5-maker.github.io/excuse-generator/"><strong>Try the demo →</strong></a></p>
-          </td>
-        </tr>
-      </table>
+      <a href="https://github.com/mathurarushi5-maker/excuse-generator"><img align="left" width="145" src="./assets/projects/excuse-generator.png" alt="Pastel clay speech bubbles, notes, and pencil."></a>
+      <h3><a href="https://github.com/mathurarushi5-maker/excuse-generator">Excuse Generator</a></h3>
+      <p>A playful excuse-maker with a desperation dial.</p>
+      <p><code>HTML</code> <code>JavaScript</code></p>
+      <p><a href="https://mathurarushi5-maker.github.io/excuse-generator/"><strong>Try the demo →</strong></a></p>
+      <br clear="left">
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <table width="100%">
-        <tr>
-          <td width="42%"><a href="https://github.com/mathurarushi5-maker/smart-vault"><img src="./assets/projects/smart-vault.png" alt="A lavender clay safe with a yellow key and dial." width="100%"></a></td>
-          <td valign="middle">
-            <h3><a href="https://github.com/mathurarushi5-maker/smart-vault">Smart Vault</a></h3>
-            <p>A workspace for market signals and reusable snippets.</p>
-            <p><code>TypeScript</code> <code>Tools</code></p>
-          </td>
-        </tr>
-      </table>
+      <a href="https://github.com/mathurarushi5-maker/smart-vault"><img align="left" width="145" src="./assets/projects/smart-vault.png" alt="A lavender clay safe with a yellow key and dial."></a>
+      <h3><a href="https://github.com/mathurarushi5-maker/smart-vault">Smart Vault</a></h3>
+      <p>A workspace for market signals and reusable snippets.</p>
+      <p><code>TypeScript</code> <code>Tools</code></p>
+      <br clear="left">
     </td>
     <td width="50%" valign="top">
-      <table width="100%">
-        <tr>
-          <td width="42%"><a href="https://github.com/mathurarushi5-maker/daily-digest"><img src="./assets/projects/daily-digest.png" alt="A warm clay coffee mug beside a folded daily digest paper." width="100%"></a></td>
-          <td valign="middle">
-            <h3><a href="https://github.com/mathurarushi5-maker/daily-digest">Daily Digest</a></h3>
-            <p>A starter for building web apps with Lit and Vite.</p>
-            <p><code>Lit</code> <code>Vite</code></p>
-          </td>
-        </tr>
-      </table>
+      <a href="https://github.com/mathurarushi5-maker/daily-digest"><img align="left" width="145" src="./assets/projects/daily-digest.png" alt="A warm clay coffee mug beside a folded daily digest paper."></a>
+      <h3><a href="https://github.com/mathurarushi5-maker/daily-digest">Daily Digest</a></h3>
+      <p>A starter for building web apps with Lit and Vite.</p>
+      <p><code>Lit</code> <code>Vite</code></p>
+      <br clear="left">
     </td>
   </tr>
 </table>
