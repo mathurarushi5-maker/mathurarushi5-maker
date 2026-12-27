@@ -20,8 +20,8 @@ jobs:
         with:
           github_user_name: mathurarushi5-maker
           outputs: |
-            assets/animations/snake.svg
-            assets/animations/snake-dark.svg?palette=github-dark
+            assets/animations/snake.svg?color_snake=%23A78BFA&color_dots=%23F2EEF7,%23E5DDF0,%23D1C2E8,%23B19BD1,%23A78BFA
+            assets/animations/snake-dark.svg?color_snake=%23F9A8D4&color_dots=%23232936,%2339304A,%2365548B,%23A78BFA,%23C4B5FD
 
       - name: Commit regenerated assets
         run: |

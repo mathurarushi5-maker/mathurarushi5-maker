@@ -1,8 +1,5 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/hero-dark.svg">
-    <img src="./assets/banners/hero-light.svg" alt="Illustrated Lilac Studio workspace with Hello, I'm Arushi" width="100%">
-  </picture>
+  <img src="./assets/hero.png" alt="Hello, I'm Arushi. Design, code and a little bit of whimsy, in a lavender clay-style scene with a cottage and aquarium." width="100%">
 </div>
 
 <div align="center">
@@ -22,14 +19,22 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="38%" valign="top">
+      <img src="./assets/about-me.png" alt="Soft 3D clay-style creative desk with a laptop, plant, sketchbook, coffee and mouse." width="100%">
+    </td>
+    <td width="62%" valign="top">
       <br>
       <h3>Hey, I'm Arushi.</h3>
       <p>I like exploring the space between design, technology and play. This is where my ideas turn into little experiments — sometimes useful, sometimes cozy, sometimes delightfully unnecessary.</p>
       <p>From decorating virtual cottages to building mood aquariums, there's a little bit of everything here.</p>
       <br>
     </td>
-    <td width="42%" valign="top">
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
       <h3>Right now</h3>
       <ul>
         <li>Experimenting with a new whimsical prototype</li>
@@ -37,15 +42,15 @@
         <li>Turning ideas into interactive experiences</li>
       </ul>
     </td>
-  </tr>
-  <tr>
-    <td valign="top">
+    <td width="50%" valign="top">
       <h3>My creative playground</h3>
       <p><code>Interactive design</code> &nbsp; <code>Prototyping</code><br>
       <code>Creative coding</code> &nbsp; <code>Web experiences</code><br>
       <code>Cozy games</code> &nbsp; <code>Little experiments</code></p>
     </td>
-    <td valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>The vibe</h3>
       <p><strong>Curiosity over convention.</strong><br>
       Playfulness with purpose.<br>
@@ -59,10 +64,7 @@
 <h2 align="center">My digital toolbox</h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/toolbox/toolbox-dark.svg">
-    <img src="./assets/toolbox/toolbox-light.svg" alt="Design and development toolkit: HTML, CSS, JavaScript, TypeScript, GitHub" width="760">
-  </picture>
+  <img src="./assets/illustrations/toolbox-soft.svg" alt="Soft raised pastel tiles for HTML, CSS, JavaScript, TypeScript, GitHub and design" width="760">
 </p>
 
 <br>
@@ -72,45 +74,45 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/mathurarushi5-maker/arushidesign"><img src="./assets/projects/arushidesign.svg" alt="Arushi Design project cover" width="100%"></a>
+      <a href="https://github.com/mathurarushi5-maker/arushidesign"><img src="./assets/projects/arushidesign.png" alt="Soft 3D clay cottage inside a browser-like design portfolio card with a pastel palette." width="100%"></a>
       <h3><a href="https://github.com/mathurarushi5-maker/arushidesign">Arushi Design</a></h3>
-      <p>My design portfolio.</p>
+      <p>My design portfolio, with work at arushidesign.com.</p>
       <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Python</code></p>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/mathurarushi5-maker/unwind"><img src="./assets/projects/unwind.svg" alt="Unwind project cover" width="100%"></a>
+      <a href="https://github.com/mathurarushi5-maker/unwind"><img src="./assets/projects/unwind.png" alt="A tiny sage-green clay cottage with a glowing window, flowers and a garden." width="100%"></a>
       <h3><a href="https://github.com/mathurarushi5-maker/unwind">Unwind</a></h3>
-      <p>A cozy cottage-core decorating game for web and mobile.</p>
+      <p>A cozy decorating game: pick a room and place stickers, magnets and charms on virtual surfaces.</p>
       <p><code>JavaScript</code> <code>TypeScript</code> <code>CSS</code></p>
       <p><a href="https://mathurarushi5-maker.github.io/unwind/"><strong>Open live demo →</strong></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/mathurarushi5-maker/mood-aquarium"><img src="./assets/projects/mood-aquarium.svg" alt="Mood Aquarium project cover" width="100%"></a>
+      <a href="https://github.com/mathurarushi5-maker/mood-aquarium"><img src="./assets/projects/mood-aquarium.png" alt="A rounded glass aquarium with pastel fish, sea plants and a tiny clay cave." width="100%"></a>
       <h3><a href="https://github.com/mathurarushi5-maker/mood-aquarium">Mood Aquarium</a></h3>
-      <p>A calm, illustrated digital aquarium in HTML.</p>
+      <p>A single-page HTML experiment titled <em>The Mood Aquarium</em>.</p>
       <p><code>HTML</code></p>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/mathurarushi5-maker/excuse-generator"><img src="./assets/projects/excuse-generator.svg" alt="Excuse Generator project cover" width="100%"></a>
+      <a href="https://github.com/mathurarushi5-maker/excuse-generator"><img src="./assets/projects/excuse-generator.png" alt="Pastel clay speech bubbles, notes and pencil for the excuse generator." width="100%"></a>
       <h3><a href="https://github.com/mathurarushi5-maker/excuse-generator">Excuse Generator</a></h3>
-      <p>A playful generator for inventively missing the moment.</p>
+      <p>A local-only excuse generator with a desperation dial and an office attendance card.</p>
       <p><code>HTML</code> <code>JavaScript</code></p>
       <p><a href="https://mathurarushi5-maker.github.io/excuse-generator/"><strong>Open live demo →</strong></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/mathurarushi5-maker/smart-vault"><img src="./assets/projects/smart-vault.svg" alt="Smart Vault project cover" width="100%"></a>
+      <a href="https://github.com/mathurarushi5-maker/smart-vault"><img src="./assets/projects/smart-vault.png" alt="A lavender clay safe with a yellow key and dial." width="100%"></a>
       <h3><a href="https://github.com/mathurarushi5-maker/smart-vault">Smart Vault</a></h3>
-      <p>A secure-feeling workspace with an intelligent, modular interface.</p>
+      <p>A product workspace for daily market signals and reusable text snippets, with configurable product intelligence views.</p>
       <p><code>TypeScript</code> <code>CSS</code> <code>JavaScript</code></p>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/mathurarushi5-maker/daily-digest"><img src="./assets/projects/daily-digest.svg" alt="Daily Digest project cover" width="100%"></a>
+      <a href="https://github.com/mathurarushi5-maker/daily-digest"><img src="./assets/projects/daily-digest.png" alt="A warm clay coffee mug beside a folded daily digest paper." width="100%"></a>
       <h3><a href="https://github.com/mathurarushi5-maker/daily-digest">Daily Digest</a></h3>
-      <p>A morning-oriented editorial experience built for the web.</p>
+      <p>A Spectrum Web Components starter for building web apps with Lit and Vite.</p>
       <p><code>TypeScript</code> <code>Python</code> <code>CSS</code></p>
     </td>
   </tr>
@@ -125,12 +127,11 @@
 <h2 align="center">Behind the commits</h2>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=mathurarushi5-maker&show_icons=true&hide_border=true&bg_color=161B22&title_color=C4B5FD&icon_color=F9A8D4&text_color=F3F4F6&ring_color=A78BFA" alt="GitHub activity statistics">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mathurarushi5-maker&layout=compact&hide_border=true&bg_color=161B22&title_color=C4B5FD&text_color=F3F4F6" alt="Most used programming languages">
+  <img src="./assets/illustrations/language-stats.svg" alt="Programming language totals in the six featured public repositories: HTML 10.6 MB, TypeScript 666 KB, CSS 531 KB, JavaScript 165 KB, Python 154 KB" width="760">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mathurarushi5-maker&hide_border=true&background=161B22&ring=A78BFA&fire=F9A8D4&currStreakLabel=C4B5FD&sideLabels=F3F4F6&dates=9CA3AF" alt="GitHub contribution streak">
+  <a href="https://github.com/mathurarushi5-maker">View my GitHub contribution activity →</a>
 </p>
 
 <br>
@@ -140,11 +141,12 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/animations/snake-dark.svg">
-    <img src="./assets/animations/snake.svg" alt="Animated contribution snake" width="760">
+    <img src="./assets/animations/snake.svg" alt="Pastel contribution garden placeholder; the scheduled workflow generates the real snake" width="760">
   </picture>
 </p>
 
 <p align="center"><em>He's just here for the little squares.</em></p>
+<p align="center"><sub>The actual contribution animation is generated by the scheduled workflow after this branch is merged.</sub></p>
 
 <br>
 
@@ -156,5 +158,5 @@
 </p>
 
 <div align="center">
-  <img src="./assets/footer/footer.svg" alt="A tiny cottage, plant and stars beneath Thanks for stopping by" width="100%">
+  <img src="./assets/footer.png" alt="Thanks for stopping by. May your bugs be tiny and your ideas be big. A clay cottage and a little fish bowl frame the message." width="100%">
 </div>

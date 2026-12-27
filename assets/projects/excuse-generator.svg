@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="Yellow playful note cover for Excuse Generator">
-  <rect width="600" height="340" rx="28" fill="#FFF9D8"/><circle cx="500" cy="54" r="90" fill="#FDE68A" opacity=".55"/>
-  <g transform="rotate(-5 230 180)"><rect x="88" y="82" width="260" height="176" rx="18" fill="#FDE68A"/><path d="M126 126h184M126 158h150M126 190h168" stroke="#29243D" stroke-width="9" stroke-linecap="round" opacity=".18"/></g>
-  <path d="M408 130c58 0 96 36 96 82 0 28-16 54-43 69l12 31-49-28c-9 2-18 3-27 3-58 0-100-32-100-76 0-45 42-81 111-81z" fill="#FFF"/>
-  <text x="403" y="220" text-anchor="middle" fill="#29243D" font-family="Arial,sans-serif" font-size="24" font-weight="700">What if…?</text>
-  <g fill="#A78BFA"><path d="M520 72l7 17 17 7-17 7-7 17-7-17-17-7 17-7z"/></g>
-</svg>

@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="Deep plum geometric vault cover for Smart Vault">
-  <rect width="600" height="340" rx="28" fill="#29243D"/><circle cx="472" cy="74" r="118" fill="#A78BFA" opacity=".12"/>
-  <rect x="124" y="58" width="352" height="224" rx="24" fill="#3A3350" stroke="#A78BFA" stroke-width="3"/>
-  <circle cx="300" cy="170" r="76" fill="#29243D" stroke="#C4B5FD" stroke-width="10"/>
-  <circle cx="300" cy="170" r="18" fill="#F9A8D4"/><g stroke="#C4B5FD" stroke-width="8" stroke-linecap="round"><path d="M300 94v58M300 188v58M224 170h58M318 170h58"/></g>
-  <g fill="#6EE7B7"><circle cx="300" cy="94" r="7"/><circle cx="376" cy="170" r="7"/><circle cx="300" cy="246" r="7"/><circle cx="224" cy="170" r="7"/></g>
-  <g fill="#F9A8D4" opacity=".8"><circle cx="88" cy="76" r="6"/><circle cx="510" cy="280" r="5"/></g>
-</svg>
