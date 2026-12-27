@@ -84,37 +84,11 @@
 
 <br>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h2 align="center">GitHub snapshot</h2>
-      <p align="center">
-        <img src="./assets/illustrations/github-stats.svg" alt="GitHub snapshot: 13 public repositories, 6 featured projects, 2 live demos, 5 languages, 0 followers, and 0 stars." width="100%">
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h2 align="center">Contribution garden</h2>
-      <p align="center">
-        <img src="./assets/illustrations/contribution-garden.svg" alt="A tiny lavender clay snake exploring a pastel checkerboard garden." width="100%">
-      </p>
-    </td>
-  </tr>
-</table>
+<h2 align="center">GitHub snapshot</h2>
 
 <p align="center">
-  <a href="https://github.com/mathurarushi5-maker">Follow along with my GitHub activity →</a>
+  <img src="./assets/illustrations/github-stats.svg" alt="GitHub snapshot: 13 public repositories, 6 featured projects, 2 live demos, 5 languages, 0 followers, and 0 stars." width="760">
 </p>
-
-<br>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/animations/snake-dark.svg">
-    <img src="./assets/animations/snake.svg" alt="A pastel snake tracing the recent GitHub contribution grid." width="760">
-  </picture>
-</p>
-
-<p align="center"><em>A little friend tracing the squares.</em></p>
 
 <br>
 
