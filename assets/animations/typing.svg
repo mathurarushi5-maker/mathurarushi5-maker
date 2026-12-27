@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="54" viewBox="0 0 720 54" role="img" aria-label="Animated rotating creative profile line">
+  <rect width="720" height="54" rx="27" fill="none"/>
+  <style>
+    .line{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:20px;text-anchor:middle;opacity:0;animation:show 16s infinite}
+    .l2{animation-delay:4s}.l3{animation-delay:8s}.l4{animation-delay:12s}
+    @keyframes show{0%,20%{opacity:1}24%,100%{opacity:0}}
+  </style>
+  <g fill="#A78BFA">
+    <text class="line" x="360" y="35">Making little things for the internet.</text>
+    <text class="line l2" x="360" y="35">Somewhere between design and code.</text>
+    <text class="line l3" x="360" y="35">Currently building something whimsical.</text>
+    <text class="line l4" x="360" y="35">A little curiosity goes a long way.</text>
+  </g>
+</svg>
