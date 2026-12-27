@@ -32,32 +32,9 @@
   </tr>
 </table>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Right now</h3>
-      <ul>
-        <li>Experimenting with a new whimsical prototype</li>
-        <li>Exploring playful interfaces</li>
-        <li>Turning ideas into interactive experiences</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>My creative playground</h3>
-      <p><code>Interactive design</code> &nbsp; <code>Prototyping</code><br>
-      <code>Creative coding</code> &nbsp; <code>Web experiences</code><br>
-      <code>Cozy games</code> &nbsp; <code>Little experiments</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>The vibe</h3>
-      <p><strong>Curiosity over convention.</strong><br>
-      Playfulness with purpose.<br>
-      Small details that make you smile.</p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/illustrations/about-details.svg" alt="Soft pastel Bento cards: right now, experimenting with a new whimsical prototype, exploring playful interfaces, and turning ideas into interactive experiences; creative playground, interactive design, prototyping, creative coding, web experiences, cozy games, and little experiments; the vibe, curiosity over convention, playfulness with purpose, and small details that make you smile." width="760">
+</p>
 
 <br>
 
