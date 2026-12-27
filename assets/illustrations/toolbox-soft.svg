@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="150" viewBox="0 0 760 150" role="img" aria-label="Soft raised pastel tiles for HTML, CSS, JavaScript, TypeScript, GitHub and design">
+  <defs>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#66566D" flood-opacity=".17"/></filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="4" y="8" width="112" height="134" rx="25" fill="#F3D8D8"/><rect x="132" y="8" width="112" height="134" rx="25" fill="#D9E6EE"/>
+    <rect x="260" y="8" width="112" height="134" rx="25" fill="#F4E5BC"/><rect x="388" y="8" width="112" height="134" rx="25" fill="#DED2E8"/>
+    <rect x="516" y="8" width="112" height="134" rx="25" fill="#DCE5D3"/><rect x="644" y="8" width="112" height="134" rx="25" fill="#E9DADF"/>
+  </g>
+  <g fill="#524454" font-family="Arial,sans-serif" font-size="15" text-anchor="middle">
+    <text x="60" y="119">HTML</text><text x="188" y="119">CSS</text><text x="316" y="119">JavaScript</text>
+    <text x="444" y="119">TypeScript</text><text x="572" y="119">GitHub</text><text x="700" y="119">Design</text>
+  </g>
+  <g filter="url(#shadow)">
+    <circle cx="60" cy="60" r="25" fill="#E9938F"/><path d="M51 46l-7 43 16-14 17 12-10-45-8 12z" fill="#FFF9F2"/>
+    <rect x="171" y="37" width="34" height="45" rx="12" fill="#8CB6CC"/><path d="M179 49h18m-18 11h18m-18 11h12" stroke="#F7FBFC" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="316" cy="60" r="25" fill="#E9C969"/><text x="316" y="67" fill="#6C5734" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="middle">JS</text>
+    <circle cx="444" cy="60" r="25" fill="#A994B9"/><text x="444" y="67" fill="#FFF9F2" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">TS</text>
+    <circle cx="572" cy="60" r="25" fill="#554957"/><path d="M562 53c0-8 21-8 21 0v12c0 8-21 8-21 0zm0 0c0 8 21 8 21 0m-21 7c0 8 21 8 21 0" fill="none" stroke="#F6EEF4" stroke-width="3"/>
+    <path d="M682 39h36c8 0 13 9 8 16l-18 28c-5 8-17 7-20-2l-12-28c-3-7 2-14 6-14z" fill="#D4B6C7"/>
+  </g>
+</svg>
