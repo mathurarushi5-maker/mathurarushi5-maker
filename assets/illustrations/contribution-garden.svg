@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="248" viewBox="0 0 760 248" role="img" aria-labelledby="title description">
+  <title id="title">A little friend in the contribution garden</title>
+  <desc id="description">A soft lavender clay snake with little spots wanders across a pastel checkerboard garden.</desc>
+  <defs>
+    <linearGradient id="board" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FCF5ED"/>
+      <stop offset="1" stop-color="#E9DCEB"/>
+    </linearGradient>
+    <linearGradient id="lavender" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#E8C8EC"/>
+      <stop offset="1" stop-color="#B994D1"/>
+    </linearGradient>
+    <pattern id="tiles" width="112" height="76" patternUnits="userSpaceOnUse">
+      <rect width="56" height="38" rx="7" fill="#E6D1EE"/>
+      <rect x="56" y="38" width="56" height="38" rx="7" fill="#E6D1EE"/>
+      <rect x="56" width="56" height="38" rx="7" fill="#F6E8B9"/>
+      <rect y="38" width="56" height="38" rx="7" fill="#F6E8B9"/>
+      <path d="M56 0v76M0 38h112" fill="none" stroke="#FFF9F1" stroke-width="3"/>
+    </pattern>
+    <filter id="shadow" x="-15%" y="-30%" width="130%" height="170%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#68596C" flood-opacity=".2"/>
+    </filter>
+    <clipPath id="inside">
+      <rect x="18" y="17" width="724" height="210" rx="23"/>
+    </clipPath>
+  </defs>
+  <rect x="8" y="8" width="744" height="232" rx="28" fill="#D9CACA"/>
+  <rect x="8" y="3" width="744" height="232" rx="28" fill="url(#board)" stroke="#FFF" stroke-opacity=".8" stroke-width="2"/>
+  <g clip-path="url(#inside)">
+    <rect x="18" y="17" width="724" height="210" fill="#F6E8B9"/>
+    <g transform="translate(-6 20) skewY(-8)">
+      <rect x="0" y="-18" width="780" height="248" fill="url(#tiles)"/>
+      <path d="M0 58h780M0 134h780M0 210h780" stroke="#FFF9F1" stroke-opacity=".65" stroke-width="3"/>
+    </g>
+    <g filter="url(#shadow)">
+      <path d="M253 139c-21 1-30 20-44 17-11-3-7-17 1-25" fill="none" stroke="#AE8AC1" stroke-width="24" stroke-linecap="round"/>
+      <path d="M253 132c23-40 51-33 74-8 22 24 42 21 62-4 23-29 48-23 69 5 19 25 43 23 62-4 14-20 30-26 49-18" fill="none" stroke="#AC89C5" stroke-width="39" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M253 125c23-40 51-33 74-8 22 24 42 21 62-4 23-29 48-23 69 5 19 25 43 23 62-4 14-20 30-26 49-18" fill="none" stroke="url(#lavender)" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M302 113l10 12m40 9 10-13m48-22 11 13m41 22 11-13m48-27 10 12" fill="none" stroke="#F6E3A9" stroke-width="10" stroke-linecap="round"/>
+      <path d="M291 145l-12 17m25-15 12 16m102-26-12 17m25-15 12 16m92-25-10 15m24-13 12 14" fill="none" stroke="#B48BC8" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="559" cy="96" r="25" fill="#DDBAE6" stroke="#AD89C5" stroke-width="4"/>
+      <ellipse cx="565" cy="79" rx="13" ry="5" transform="rotate(-25 565 79)" fill="#F6E7F7" opacity=".8"/>
+      <circle cx="568" cy="92" r="3.5" fill="#403349"/>
+      <circle cx="551" cy="89" r="2" fill="#F8F1F8"/>
+      <path d="M566 105q-7 7-14 3" fill="none" stroke="#785D85" stroke-width="2" stroke-linecap="round"/>
+      <path d="M542 83l-5-9m17 1 1-11" stroke="#AE89C3" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g fill="#FFF6E5" opacity=".8">
+      <circle cx="177" cy="85" r="4"/><circle cx="626" cy="166" r="3"/>
+      <path d="M643 57l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+      <path d="M133 158l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+    </g>
+  </g>
+</svg>
